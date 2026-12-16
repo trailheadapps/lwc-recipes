@@ -2,7 +2,7 @@
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <apiVersion>66.0</apiVersion>
     <description
-    >A simple greeting flow for demonstrating flow navigation from LWC</description>
+    >A simple greeting flow for demonstrating flow navigation from LWC to Salesforce UI</description>
     <interviewLabel
     >Simple Greeting Flow {!$Flow.CurrentDateTime}</interviewLabel>
     <label>Simple Greeting Flow</label>
